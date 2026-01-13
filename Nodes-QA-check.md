@@ -2,8 +2,6 @@ Before read [Nodes-QA-check](Nodes-QA-rules)
 
 # Generate images
 
-Last checked date `13.01.2026`
-
 | Provider            | Model                   | Checked | Capabilities                              |
 |---------------------|-------------------------|---------|--------------------------------------------|
 | Stability AI        | Stable Diffusion 3.5    | ⬜      | text-to-image, image-to-image              |
