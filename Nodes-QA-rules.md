@@ -36,8 +36,6 @@ Each node should feel self-documented, even for first-time users.
 * Deterministic vs non-deterministic behavior clearly stated
 * Performance expectations (fast / slow / GPU-heavy) if relevant
 
----
-
 ## Node Quality Checklist
 
 ### 🌍 Internationalization (i18n)
@@ -85,8 +83,6 @@ Defaults should allow **instant execution**.
 * Clear error messages (what + how to fix)
 * No silent failures
 
----
-
 ### 📊 Metadata & Debugging
 
 * Logs with payloads
@@ -97,6 +93,15 @@ Defaults should allow **instant execution**.
 * Explicit limits (max size, max duration, max batch)
 * Graceful handling of invalid or extreme inputs
 
+### ✅ Provider Contract Verification
+
+Before a node is published:
+
+* [ ] API documentation reviewed and version pinned
+* [ ] All important provider parameters are exposed
+* [ ] Piper defaults match provider defaults
+* [ ] Error codes mapped and handled explicitly
+
 ## Node Definition Acceptance Criteria
 
 A node is **catalog-ready** only if:
@@ -106,8 +111,6 @@ A node is **catalog-ready** only if:
 * ✅ Works correctly in isolation **and** in pipelines
 * ✅ Follows naming, defaults, and UX conventions
 * ✅ Is safe to expose to non-technical users
-
----
 
 ## One-Sentence Rule
 
