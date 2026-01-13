@@ -1,4 +1,4 @@
-Before read [!Nodes-QA-check]
+Before read ![Nodes-QA-check]
 
 # Generate images
 
