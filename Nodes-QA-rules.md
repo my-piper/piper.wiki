@@ -112,28 +112,3 @@ A node is **catalog-ready** only if:
 ## One-Sentence Rule
 
 > **If a user cannot understand what a node does and successfully run it within 10 seconds, the node is not ready.**
-
-# Generate images
-
-Last checked date `13.01.2026`
-
-| Provider            | Model                   | Checked | Capabilities                              |
-|---------------------|-------------------------|---------|--------------------------------------------|
-| Stability AI        | Stable Diffusion 3.5    | ⬜      | text-to-image, image-to-image              |
-| Recraft             | Recraft V3              | ⬜      | text-to-image, image-to-image              |
-| Recraft             | Recraft V3 SVG          | ⬜      | text-to-image, image-to-image, svg         |
-| Recraft             | Recraft Vectorize       | ⬜      | text-to-image, image-to-image, svg         |
-| Qwen / Alibaba      | Qwen Image              | ⬜      | text-to-image, image-to-image              |
-| Google              | Google Nano Banana      | ⬜      | image-to-image                             |
-| Google              | Google Nano Banana Pro  | ⬜      | image-to-image                             |
-| Google              | Google Imagen 4         | ⬜      | image-to-image                             |
-| Tencent (Hunyuan)   | Hunyuan Image           | ⬜      | image-to-image                             |
-| Luma                | Luma Photon             | ⬜      | text-to-image, image-to-image              |
-| Minimax             | Minimax Image 1         | ⬜      | text-to-image, image-to-image              |
-| Runway              | Runway Gen4 Image       | ⬜      | text-to-image, image-to-image              |
-| Ideogram            | Ideogram V3             | ⬜      | text-to-image, image-to-image              |
-| Ideogram            | Ideogram V3 Character   | ⬜      | text-to-image, image-to-image              |
-| Black Forest Labs   | FLUX Kontext            | ⬜      | text-to-image, image-to-image              |
-| Bytedance           | Seedream                | ⬜      | text-to-image, image-to-image              |
-| Bytedance           | Seededit 3              | ⬜      | text-to-image, image-to-image              |
-| Pruna AI            | Z-Image Turbo           | ⬜      | text-to-image, image-to-image              |
